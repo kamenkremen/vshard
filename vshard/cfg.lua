@@ -588,6 +588,7 @@ end
 return {
     check = cfg_check,
     check_option = check_option,
+    validate_config = validate_config,
     extract_vshard = cfg_extract_vshard,
     extract_box = cfg_extract_box,
     extract_identifiers = cfg_extract_identifiers,
